@@ -350,7 +350,7 @@ text-align: center;
   /* Subtle dark bottom gradient ensures price badge pops over any product image */
   background-image:
     linear-gradient(to top, rgba(9, 32, 85, 0.72) 0%, rgba(9, 32, 85, 0.08) 55%, transparent 100%),
-    url("../IMG/images/baa57867-b039-41a1-ad61-ac0943ed6d85.webp");
+    url("baa57867-b039-41a1-ad61-ac0943ed6d85.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
