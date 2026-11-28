@@ -127,7 +127,7 @@ header {
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  background: url("../IMG/images/mylogo.webp") center / cover no-repeat,
+  background: url("mylogo.webp") center / cover no-repeat,
               linear-gradient(135deg, var(--primary), var(--accent));
   border: 2px solid #ffffff;
   box-shadow: 0 0 0 2px var(--primary), var(--shadow-sm);
