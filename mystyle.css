@@ -36,7 +36,7 @@
 body {
   background-color: var(--bg-body);
   background-image: radial-gradient(circle at top right, rgba(20, 184, 166, 0.07), transparent 45%);
-  background-image: url("/image.jpeg");
+  background-image: url("my image.jpeg");
   background-repeat: no-repeat;
   background-size: cover;
   color: var(--text-main);
