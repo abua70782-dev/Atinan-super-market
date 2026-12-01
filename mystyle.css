@@ -348,7 +348,7 @@ text-align: center;
 .imgi {
   background-color: var(--bg-card);
   /* Subtle dark bottom gradient ensures price badge pops over any product image */
-  background-image:url("baa57867-b039-41a1-ad61-ac0943ed6d85.webp");
+  background-image:url("my image.jpeg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
